@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thunderous-mermaid-25fe2d.netlify.app/sitemap.xml

@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thunderous-mermaid-25fe2d.netlify.app/sitemap.xml
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://sharmahardwareindore-cmd.github.io/sharma-hardware-website/sitemap.xml
